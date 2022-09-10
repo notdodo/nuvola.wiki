@@ -12,4 +12,14 @@ The following ideas and TODOs are not yet implemented.
 - Implements all CIS controls Yaml rules for the supported services
 - Live synchronization to update the database with real-time changes on AWS to create alerts on specific operations
 
-# TODO call for action and PRs
+## Call for action
+
+nuvola is an open-source software that needs the help of all users to:
+
+- report bugs and issues
+- report new improvements
+- review issues and pull requests
+- fix bugs and issues
+- create new rules
+- improve the overall software quality
+
