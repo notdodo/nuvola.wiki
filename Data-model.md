@@ -20,7 +20,7 @@ The modelling of cloud resources and services can be simplified using **nodes** 
 The following schema is the result of the data model design:
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/6991986/188739616-0c87a136-9093-4980-9329-16f1ffc7c8e8.png" height="400">
+  <img src="https://user-images.githubusercontent.com/6991986/189498974-6855639a-5fcf-4627-b317-211484676c7f.png" height="400">
 </p>
 
 A Node represents a single IAM User, Role, Policy, Service Instance or an Action in an cloud account (at the moment only AWS is supported). Each node stores information, the configurations and data of the object represented: for example, an EC2 instance node also contains information like the InstanceID, the used instance profile, the VPC configurations, creation date, etc.
