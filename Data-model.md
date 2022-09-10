@@ -23,6 +23,35 @@ The following schema is the result of the data model design:
   <img src="https://user-images.githubusercontent.com/6991986/189498974-6855639a-5fcf-4627-b317-211484676c7f.png" height="600">
 </p>
 
+<details>
+  <summary><b>Schema creation queries</b></summary>
+
+```cypher
+MERGE (u:User{name: "User"})
+MERGE (r:Role{name: "Role"})
+MERGE (g:Group{name: "Group"})
+MERGE (p:Policy{name: "Policy"})
+MERGE (a:Action{name: "Action"})
+MERGE (s:Service{name: "Service"})
+MERGE (v:Vpc{name: "VPC"})
+
+MERGE (u)-[:MEMBER_OF{from: 1, to: "N"}]->(g)
+MERGE (u)-[:HAS_POLICY{from: 1, to: "N"}]->(p)
+MERGE (r)-[:HAS_POLICY{from: 1, to: "N"}]->(p)
+MERGE (g)-[:HAS_POLICY{from: 1, to: "N"}]->(p)
+MERGE (p)-[:ALLOWS{from: 1, to: "N"}]->(a)
+MERGE (a)-[:ON{from: 1, to: "N"}]->(s)
+MERGE (a)-[:ON{from: 1, to: "N"}]->(u)
+MERGE (a)-[:ON{from: 1, to: "N"}]->(g)
+MERGE (a)-[:ON{from: 1, to: "N"}]->(p)
+MERGE (a)-[:ON{from: 1, to: "N"}]->(r)
+MERGE (s)-[:NETWORK{from: 1, to: "N"}]->(v)
+MERGE (v)-[:LINKED{from: 1, to: "N"}]->(v)
+MERGE (s)-[:USES{from:1, to: 1}]->(r)
+```
+
+</details>
+
 A Node represents a single IAM User, Role, Policy, Service Instance or an Action in an cloud account (at the moment only AWS is supported). Each node stores information, the configurations and data of the object represented: for example, an EC2 instance node also contains information like the InstanceID, the used instance profile, the VPC configurations, creation date, etc.
 
 - **Role**: a Node representing an AWS role or instance profile
