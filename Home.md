@@ -36,7 +36,7 @@ nuvola is created with three major subset of features:
   - to explore the graph database searching for misconfigurations and security problems
   - to help DevOps have a better understanding of the environment
 - **Enumerate** (_TODO_: not yet implemented)
-  - to helps red teamers, real attackers, and security analysts collect information on an AWS account without a privileged account
+  - to helps red teamers, DevOps, and security analysts collect information on an AWS account without a privileged account
   - to emulate the behavior of BloodHound to collect Active Directory trees even from a non-privileged account
 
 ## Support
