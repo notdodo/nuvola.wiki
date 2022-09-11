@@ -38,7 +38,7 @@ In Prima Assicurazioni there are thousand roles, hundreds of EC2 instances and b
 
 Managing such numbers, from a security and DevOps perspective, it's very difficult and a tool that provides general and detailed information could be very helpful; especially within the management of IAM permissions.
 
-In addition, AWS IAM allows to grant or deny permissions only to specific objects using conditions or specifying resource access policies instead of IAM policies. For each role or user the effective permissions must be validated evaluating all possible policies applied from different sources (attached policies, inline policies, group policies, CSP policies, permission boundaries, etc.) and conditions.
+In addition, AWS IAM allows to grant or deny permissions only to specific objects using conditions or specifying resource access policies instead of IAM policies. For each role or user the effective permissions must be validated evaluating all possible policies applied from different sources (attached policies, inline policies, group policies, Service control policies (SCP), permission boundaries, etc.) and conditions.
 
 ## Acknowledgement
 
