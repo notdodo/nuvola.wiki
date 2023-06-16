@@ -1,6 +1,6 @@
 # nuvola: Six Degrees of ~~Domain Admin~~ Identity and Access Management
 
-**nuvola** (with the lowercase n) is an open-source tool, developed by [Prima Assicurazioni](https://www.prima.it/), to perform automatic and manual security analysis on AWS environments configurations and services using predefined, extensible and custom rules created using a simple Yaml syntax.
+**nuvola** (with the lowercase n) is an open-source tool, developed by the Security Team of [Prima Assicurazioni](https://www.prima.it/), to perform automatic and manual security analysis on AWS environments configurations and services using predefined, extensible and custom rules created using a simple Yaml syntax.
 
 ## Index
 
